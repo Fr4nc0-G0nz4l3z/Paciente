@@ -1,5 +1,6 @@
 package cl.franco.paciente.dto;
 
+
 import lombok.*;
 import java.time.LocalDate;
 import lombok.AllArgsConstructor;
